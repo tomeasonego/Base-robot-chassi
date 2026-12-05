@@ -1,3 +1,4 @@
 <img width="1361" height="912" alt="chass" src="https://github.com/user-attachments/assets/35aacf0e-0ccc-4a10-a0f7-9b04dbde2320" />
 # Base-robot-chassi
-My project is a chassis for a 4x4 robot. The motor model that fits perfectly is the Dynamixel AX-12A, and the top cap over the mount is secured with pieces of wire.
+My project is a chassis for a 4x4 robot, designed to fit the Dynamixel AX-12A motor perfectly. The top cap over the mount is secured using pieces of wire. The motors should be installed so that their output shafts face opposite directions (e.g., one facing left and the other facing right, both pointing outward) to allow wheels to be attached later.
+The model should be printed in the exact orientation provided in the STL file. The top caps can be placed separately on the build plate—this is up to whoever is printing it, though my recommendation is to print them detached from the main model, as this saves filament by reducing the need for supports.
